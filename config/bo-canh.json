@@ -1,0 +1,67 @@
+{
+  "A-do-thi-dem": {
+    "phong_cach": "Modern urban night drama, neon and tungsten light, wet reflections, teal and amber grade. No readable signs.",
+    "canh": {
+      "1-mua-o-trong": "Holding a clear umbrella in the rain on a neon-lit street, black trench coat, looking into the camera.",
+      "2-trong-xe": "Seen through a rain-streaked car side window, sitting in the back seat, coloured city lights sliding over his face, dark suit.",
+      "3-san-thuong": "On a rooftop at night, huge blurred city lights behind, leather jacket over a white tee, wind in his hair.",
+      "4-tau-dien": "Alone in an empty metro carriage at night, grey hoodie under a wool coat, cool fluorescent light, looking at the camera.",
+      "5-quan-mi-dem": "Sitting at a tiny late-night noodle stall, steam rising through warm lamp light, denim jacket, soft smile.",
+      "6-ngua-den-pho": "Walking a black horse along an empty wet boulevard, long black coat, red neon haze behind.",
+      "7-bot-dien-thoai": "Inside an old glass phone booth glowing warm at night, rain on the glass, brown jacket, receiver at his ear, longing look.",
+      "8-cau-thang": "Leaning in a stairwell lit by one red light and one blue light, black shirt, intense look into the camera."
+    }
+  },
+  "B-thoi-xua-indochine": {
+    "phong_cach": "Period drama set in 1930s-1950s Vietnam, warm faded film colours, golden dust in the light, elegant nostalgic mood.",
+    "canh": {
+      "1-vest-linen": "Cream linen three-piece suit, standing on the balcony of an old yellow colonial villa, shutters behind, late sun.",
+      "2-tiem-sach": "In an old bookshop with tall wooden shelves, white shirt and suspenders, holding an open book, looking up at the camera.",
+      "3-xe-dap": "Beside a vintage bicycle on a tree-lined street with falling yellow leaves, white shirt, beige trousers, gentle smile.",
+      "4-ao-dai-den": "Black traditional men's ao dai, sitting on a carved wooden chair in an antique house, light from a courtyard.",
+      "5-ga-tau": "Leaning out of an old train window, brown vest and white shirt, steam and golden light, smiling at the camera.",
+      "6-ngua-trang-dinh-thu": "Standing beside a white horse in front of old iron gates, tailored riding jacket, morning mist.",
+      "7-piano": "Sitting at an old upright piano in a dim room, window light on his face, white shirt with sleeves rolled, turning to the camera.",
+      "8-hien-mua": "Under the tiled eaves of an old house while heavy rain falls, brown cardigan, looking into the camera."
+    }
+  },
+  "C-su-thi": {
+    "phong_cach": "Epic large-scale feature film, vast landscapes, dramatic skies, heroic mood, fabric moving in wind. No weapons.",
+    "canh": {
+      "1-dinh-nui": "On a mountain ridge above a sea of clouds at sunrise, dark hooded cloak, hood down, close enough to see his face clearly.",
+      "2-phi-ngua": "Galloping on a chestnut horse through shallow water at golden hour, water splashing, white loose shirt, waist-up framing with sharp face.",
+      "3-tuong-quan": "Vietnamese historical general in ornate dark bronze and leather lamellar armour with a deep red cape, topknot, black horse behind, misty dawn.",
+      "4-hoang-tu": "Young Vietnamese prince in a deep gold and navy brocade royal robe, inside a dark lacquered wooden hall with candlelight.",
+      "5-thao-nguyen": "Nomad rider on endless green steppe under storm light, fur-trimmed leather coat, holding the reins of a bay horse, looking at the camera.",
+      "6-hang-dong": "At the mouth of an enormous cave with a beam of light and mist, explorer jacket and scarf, looking at the camera.",
+      "7-bien-bao": "On black rocks by a stormy sea, long dark coat, spray in the air, a black horse beside him.",
+      "8-tuyet-nui": "In a snowy mountain pass, thick fur-collared coat, snow on his hair, cold blue light with a warm glow on his face."
+    }
+  },
+  "D-lang-man": {
+    "phong_cach": "Tender romantic drama, soft natural light, pastel or honey-toned film colours, shallow focus, intimate mood.",
+    "canh": {
+      "1-hoa-huong-duong": "In a tall sunflower field at sunset, white linen shirt, warm smile into the camera.",
+      "2-quan-ca-phe": "By a rainy cafe window, cream knit sweater, a cup of coffee on the table, chin resting on his hand, soft smile.",
+      "3-bien-xanh-gio": "On a windy cliff above a blue sea, light blue shirt, hair blowing, laughing naturally.",
+      "4-hoa-anh-dao": "Under blossoming pink cherry trees with petals falling, beige trench coat, looking into the camera.",
+      "5-ngua-hoang-hon": "Forehead close to a chestnut horse in glowing backlit grass, rust sweater, tender smile toward the camera.",
+      "6-tuyet-den-vang": "Winter evening street with blurred warm string lights and falling snow, camel coat and cream scarf, gentle smile.",
+      "7-ruong-hoa-oai-huong": "Walking through a lavender field at dusk leading a white horse, white shirt, looking back at the camera.",
+      "8-san-nha-nang-som": "Morning sun through white curtains, white tee and open light shirt, sitting on a wooden floor by the window, calm smile."
+    }
+  },
+  "E-tong-tai": {
+    "phong_cach": "Sleek modern thriller about a powerful young CEO, high-end menswear, luxurious architecture, controlled dramatic light, deep contrast.",
+    "canh": {
+      "1-van-phong-kinh": "Standing by floor-to-ceiling glass in a high-rise office at blue hour, charcoal three-piece suit, city lights behind.",
+      "2-ghe-da": "Seated in a dark leather armchair, black suit, open white collar, one warm lamp, confident look into the camera.",
+      "3-xe-sang": "Leaning on a plain unbranded black luxury sedan at night in an underground garage, long black coat, cold strip lights.",
+      "4-san-bay": "Walking across a private airfield at sunset, navy coat over a suit, wind in his hair, small jet blurred behind.",
+      "5-thang-may": "Inside a mirrored gold-lit elevator, adjusting his cuff, dark green suit, black turtleneck, looking at the camera.",
+      "6-ngua-dua": "In an elegant private stable with polished wood, tailored brown suit, one hand on a glossy black thoroughbred.",
+      "7-ban-hop": "At the head of a long dark table, fingertips together, single overhead light, midnight blue suit, piercing calm look.",
+      "8-da-tiec": "At a black-tie gala, black velvet tuxedo jacket, golden bokeh chandeliers behind, slight smile. Nobody else in focus."
+    }
+  }
+}
